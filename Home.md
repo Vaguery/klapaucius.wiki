@@ -1,1 +1,65 @@
-Welcome to the klapaucius wiki!
+# Table of Contents
+
+- What is Push?
+  - The basic interpreter cycle
+  - General "design motifs" in the Push language
+  - The Klapaucius dialect of Push
+  - Push and what a "type" is
+  - Instructions: lots of them
+  - Bindings, input and output
+- Using the Klapaucius interpreter
+  - `(push.core/interpreter ...)`
+  - `(push.core/run ...)`
+  - Setting the step limit
+  - Using `bindings` as "inputs"
+  - Using `bindings` as outputs
+  - `Interpreter` modes
+- Push types
+  - `:boolean`
+  - `:char`
+  - `:generator`
+  - `:quoted`
+  - `:ref`
+  - `:scalar`
+  - `:set`
+  - `:string`
+  - `:tagspace`
+  - `:vector`
+  - the `:vectorized` types
+  - `Aspects` of types
+    - `:comparable`
+    - `:equatable`
+    - `:movable`
+    - `:printable`
+    - `:quotable`
+    - `:repeatable`
+    - `:cycling`
+    - `:returnable`
+    - `:storable`
+    - `:taggable`
+    - `:to_tagspace`
+    - `:visible`
+- Push modules
+  - `:code`
+  - `:exec`
+  - `:environment`
+- Other Push stacks
+  - `:error`
+  - `:log`
+  - `:print`
+  - `:return`
+- Understanding the new types
+  - Bindings
+  - Tagspaces
+  - Generators
+  - Cyclers
+  - QuotedCode
+- Writing instructions
+  - The Push DSL
+  - Handling errors
+  - Interconnecting types to one another
+- Control structures in Push
+  - Branching
+  - Iteration
+  - Recursion
+  - The weird stuff
