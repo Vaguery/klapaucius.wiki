@@ -1,4 +1,4 @@
-# Table of Contents
+# Way too many pages...
 
 - What is Push?
   - The basic interpreter cycle
