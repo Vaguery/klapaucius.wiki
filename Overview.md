@@ -1,4 +1,4 @@
-# Optimistic overview
+# Table of Contents
 
 - What is Push?
   - The basic interpreter cycle
