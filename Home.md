@@ -7,6 +7,7 @@
   - Push and what a "type" is
   - Instructions: lots of them
   - Bindings, input and output
+  - Understanding "argument order"
 - Using the Klapaucius interpreter
   - `(push.core/interpreter ...)`
   - `(push.core/run ...)`
@@ -14,6 +15,7 @@
   - Using `bindings` as "inputs"
   - Using `bindings` as outputs
   - `Interpreter` modes
+  - Tracing a program's execution
 - Push types
   - `:boolean`
   - `:char`
