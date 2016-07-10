@@ -17,7 +17,7 @@
   - `Interpreter` modes
   - Tracing a program's execution
 - Push types
-  - [`:boolean`](https://github.com/Vaguery/klapaucius/wiki/Type-:boolean)
+  - [`:boolean`](wiki/Type-:boolean)
   - `:char`
   - `:complex`
   - `:generator`
