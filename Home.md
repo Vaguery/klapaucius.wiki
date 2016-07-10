@@ -19,7 +19,9 @@
 - Push types
   - `:boolean`
   - `:char`
+  - `:complex`
   - `:generator`
+  - `:interval`
   - `:quoted`
   - `:ref`
   - `:scalar`
