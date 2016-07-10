@@ -17,7 +17,7 @@
   - `Interpreter` modes
   - Tracing a program's execution
 - Push types
-  - `:boolean`
+  - [[`:boolean`|Type-:boolean]]
   - `:char`
   - `:complex`
   - `:generator`
